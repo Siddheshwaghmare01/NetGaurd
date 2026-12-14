@@ -1,0 +1,43 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environments & Bytecode
+env/
+venv/
+.venv/
+newenv/
+backend/env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Logs & Runtime Artifacts
+*.log
+app.log
+.gradio/
+flagged/
+
+# Large Datasets & Local Traffic Captures
+*.csv
+*.pcap
+*.pcapng
+backend/ml_model/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+backend/ml_model/saved_model/normal_baseline.csv
+
+# Truffle Root Build (compiled artifacts live in backend/blockchain/build/)
+/build/
+
+# Local Personal Study / Reference Notes
+interview_preparation_guide.md
+cybersecurity_theory_note.md
+project_deep_dive.md
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

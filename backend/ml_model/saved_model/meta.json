@@ -1,0 +1,20 @@
+{
+  "sequence_length": 100,
+  "feature_count": 9,
+  "feature_names": [
+    "duration",
+    "protocol_type",
+    "src_bytes",
+    "dst_bytes",
+    "src_port",
+    "dst_port",
+    "packet_count",
+    "flag_syn",
+    "flag_fin"
+  ],
+  "threshold": 0.8388193649053569,
+  "val_auc": 0.9995593428611755,
+  "val_accuracy": 0.9851865172386169,
+  "val_precision": 0.9317803382873535,
+  "val_recall": 0.9991079568862915
+}
